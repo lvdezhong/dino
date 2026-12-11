@@ -1,0 +1,15 @@
+{
+  "name": "chrome-dino-local",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test scripts/game.test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.9",
+    "jsdom": "26.1.0",
+    "pngjs": "7.0.0"
+  }
+}

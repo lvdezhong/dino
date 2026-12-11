@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN" class="offline">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>chrome://dino/</title>
+  <style>/* 游戏样式 */</style>
+</head>
+<body>
+  <main class="interstitial-wrapper">
+    <div id="main-content">
+      <span class="icon-offline" aria-hidden="true"></span>
+      <h1 id="instructions">按空格键即可开始游戏</h1>
+    </div>
+  </main>
+
+  <div id="offline-resources" hidden>
+    <img id="offline-resources-1x" src="%%100-offline-sprite.png%%" alt="">
+    <img id="offline-resources-2x" src="%%200-offline-sprite.png%%" alt="">
+  </div>
+
+  <template id="audio-resources">
+    <audio id="offline-sound-press" src="%%button-press.mp3%%"></audio>
+    <audio id="offline-sound-hit" src="%%hit.mp3%%"></audio>
+    <audio id="offline-sound-reached" src="%%score-reached.mp3%%"></audio>
+    <!-- 巴克颤音资源 -->
+  </template>
+
+  <!-- 巴克哈气资源 -->
+  <script>/* 游戏脚本 */</script>
+  <!-- Chromium 许可证 -->
+</body>
+</html>
